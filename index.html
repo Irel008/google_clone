@@ -10,11 +10,40 @@
     <!-- Iconos de google -->
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <!-- Importar la hoja de estilos -->
-    <link href="style.css" rel="stylesheet">
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
 </head>
-<body>
-    <!-- Tu código HTML va aquí -->
-    <!-- Importar el script -->
-    <script src="scripts.js"></script>
+<body class = "flex flex-col min-h-screen item-center justify bg-gray-500">
+
+    <header class = "absolute top-4 right-4 space-x-4 text-sm text-black-950">
+        <a href = "#" class = "hover:underline">Gmail</a>
+        <a href = "#" class = "hover:underline">Imágenes</a>
+    </header>
+
+    <main class = "lex flex-co1 item center">
+        <img src = "https://www.netwrk.sk/Google_logo.png" 
+        alt = "Google" class = "mb-8 w-90 h-40 item-center" > 
+
+        <div class = "flex items-center w-full max w-lg border rounded-full px-4 py-2 bg-white" >
+            <input type = "text" placeholder="Buscar en Google" class="flex-1 outline-none">
+
+        </div>
+
+        <div class = "flex gap-4 mt-6">
+
+            <button class="bg-gray-100 px-4 py-2 rounded hover:bg-gray-200 trassition">
+                Buscar en Google
+            </button>
+            <button class="bg-gray-100 px-4 py-2 rounded hover:bg-gray-200 trassition">
+                Voy a tener suerte
+            </button>
+
+        </div>
+        
+         
+
+
+
+    </main>
+
 </body>
 </html> 
