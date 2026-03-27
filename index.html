@@ -12,16 +12,15 @@
     <!-- Importar la hoja de estilos -->
     <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
 </head>
-<body class = "flex flex-col min-h-screen item-center justify bg-gray-500">
+<body class = "flex flex-col min-h-screen items-center justify-center bg-gray-500">
 
-    <header class = "absolute top-4 right-4 space-x-4 text-sm text-black-950">
+    <header class = "absolute top-4 right-4 space-x-4 text-sm text-gray-950">
         <a href = "#" class = "hover:underline">Gmail</a>
         <a href = "#" class = "hover:underline">Imágenes</a>
     </header>
 
-    <main class = "lex flex-co1 item center">
-        <img src = "https://www.netwrk.sk/Google_logo.png" 
-        alt = "Google" class = "mb-8 w-90 h-40 item-center" > 
+    <main class = "flex flex-col items-center ">
+        <img src = "https://white.logodownload.org/wp-content/uploads/2020/11/google-white-logo.png" alt = "Google" class = "mb-8 w-100 h-30 items-center" > 
 
         <div class = "flex items-center w-full max w-lg border rounded-full px-4 py-2 bg-white" >
             <input type = "text" placeholder="Buscar en Google" class="flex-1 outline-none">
@@ -30,20 +29,22 @@
 
         <div class = "flex gap-4 mt-6">
 
-            <button class="bg-gray-100 px-4 py-2 rounded hover:bg-gray-200 trassition">
+            <button class= "bg-gray-100 px-4 py-2 rounded hover:bg-gray-200 transition">
                 Buscar en Google
             </button>
-            <button class="bg-gray-100 px-4 py-2 rounded hover:bg-gray-200 trassition">
+            <button class= "bg-gray-100 px-4 py-2 rounded hover:bg-gray-200 transition">
                 Voy a tener suerte
             </button>
 
         </div>
         
-         
+        <div id = "historial" class = "mt-6 text-gray-700 text-sm space-y-1"></div> 
 
 
 
     </main>
+    <script src = "scripts2.js"></script>
+
 
 </body>
 </html> 
